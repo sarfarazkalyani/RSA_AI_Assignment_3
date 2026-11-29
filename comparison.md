@@ -1,0 +1,3 @@
+Locator quality: For Book Now, the MCP-based version was more robust. Both versions used the same button test ID, but MCP found the event card by its exact heading. Codegen used combined card text that included Featured, so removing that badge could break the locator.
+Agent effort: The CLI workflow needed more follow-up prompts. I asked the agent to open the booking card that matched the reference generated during the test and to verify that the cancellation message contained that same reference.
+Manual clean-up: In Assignment 3, I inspected the cancellation UI and shared an HTML snippet and locator details so the agent could identify the confirmation button and message. I didn’t need to provide that level of troubleshooting in Assignments 1 and 2.
